@@ -28,7 +28,7 @@ export default function Navbar() {
           className="navbar-brand fw-bolder text-uppercase"
           to={"/"}
         >
-          Start Framework
+          Portofolio
         </Link>
         <button
           className="navbar-toggler"

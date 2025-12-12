@@ -37,7 +37,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="cpyright-style text-center py-3 mt-4">
-        <p className="m-0">Copyright © Your Website 2021</p>
+        <p className="m-0">Copyright © Mustafa 2026</p>
       </div>
     </footer>
     </>
